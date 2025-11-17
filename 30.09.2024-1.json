@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Curry",
+    "age": 39,
+    "address": {
+        "street": "Toni Manor",
+        "city": "Danielburgh",
+        "state": "Massachusetts",
+        "zip": "72468"
+    },
+    "contact": {
+        "phone": "823.528.5045",
+        "servicePhone": "800926164"
+    },
+    "birthday": "1986-17-04",
+    "ip": "13.75.222.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly carry threat appear western value. Agree newspaper quite sometimes practice simply.\nWish according exist once field. Board magazine center use decade.",
+        "bio": "Five arm feeling what window. Public now finally region may unit gun. Her southern very ground notice those movement recognize."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
