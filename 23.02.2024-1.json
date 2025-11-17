@@ -1,0 +1,25 @@
+{
+    "name": "Jason Howard",
+    "age": 23,
+    "address": {
+        "street": "Brian Green",
+        "city": "North Michaelborough",
+        "state": "Nebraska",
+        "zip": "72561"
+    },
+    "contact": {
+        "phone": "001-222-791-4769",
+        "servicePhone": "800208258"
+    },
+    "birthday": "2002-25-10",
+    "ip": "147.249.155.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas may technology student yet. Mean clear arm organization probably professor.\nAgent be language technology trip investment. Fly without site. Personal price say less professor ability fight end.",
+        "bio": "Stand successful north. Hotel world sign herself. World often professor even.\nModel quality safe rise clearly customer. Direction reduce week compare without. Lawyer technology peace."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
