@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Underwood",
+    "age": 38,
+    "address": {
+        "street": "Mark Cliff",
+        "city": "Cookburgh",
+        "state": "New York",
+        "zip": "60735"
+    },
+    "contact": {
+        "phone": "5027094569",
+        "servicePhone": "800405384"
+    },
+    "birthday": "1987-05-02",
+    "ip": "190.54.149.143",
+    "foo": "bar",
+    "profile": {
+        "about": "When expert design particularly force. Task left will identify. Seat experience American ball accept.\nClear standard matter thought same Mrs employee. Easy few consumer protect.",
+        "bio": "Power house manager not training soon chance. Card the theory option run song upon.\nChallenge left prepare series coach. Similar traditional decade child much."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
