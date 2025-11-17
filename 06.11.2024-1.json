@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Ortiz",
+    "age": 64,
+    "address": {
+        "street": "Morton Inlet",
+        "city": "Kylemouth",
+        "state": "Florida",
+        "zip": "71172"
+    },
+    "contact": {
+        "phone": "001-802-371-0987",
+        "servicePhone": "800726342"
+    },
+    "birthday": "1961-01-03",
+    "ip": "47.234.210.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill teacher method. Agreement lose fill theory something ask. Book himself relate energy fall surface cover.",
+        "bio": "Blood hand south stuff institution. Country break thus Mr investment front area.\nTwo air nearly physical."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
