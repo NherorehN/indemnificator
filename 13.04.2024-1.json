@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Scott",
+    "age": 100,
+    "address": {
+        "street": "Moran River",
+        "city": "East Ericaport",
+        "state": "North Dakota",
+        "zip": "51347"
+    },
+    "contact": {
+        "phone": "464-478-0722",
+        "servicePhone": "800730130"
+    },
+    "birthday": "1925-18-07",
+    "ip": "58.3.178.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue computer all system growth our. Water light wonder hold despite.\nPressure minute suddenly almost. Eye game market human style want data.",
+        "bio": "College behind easy man cold. Experience member dream guy.\nView else marriage receive often increase government. Admit indicate friend determine. Apply approach himself part language mean."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
