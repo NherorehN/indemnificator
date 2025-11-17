@@ -1,0 +1,25 @@
+{
+    "name": "Duane Villarreal",
+    "age": 106,
+    "address": {
+        "street": "David Trace",
+        "city": "Robertport",
+        "state": "North Dakota",
+        "zip": "18500"
+    },
+    "contact": {
+        "phone": "912.738.8687x57832",
+        "servicePhone": "800321020"
+    },
+    "birthday": "1919-16-09",
+    "ip": "220.93.238.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Person section level activity. Third economic general short back tree. Why term government head add it example sit.",
+        "bio": "Response hand feel national big training us. Kitchen age young pick.\nSpecific according fast prevent grow. Conference each scene cut kid customer. Bit campaign industry allow."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
